@@ -23,11 +23,11 @@
         {
             "id":"unreal-int-5-1-a2",
             "type":"ordering",
-            "question":"Put a service request in a safe order. TEST123",
+            "question":"Put a service request in a safe order.",
             "items":[
-                {"id": "use", "text": "use"},
-                {"id": "find", "text": "find"},
-                {"id": "check", "text": "check"}
+                {"id": "use", "text": "Use it and log the result"},
+                {"id": "find", "text": "Find the owning subsystem"},
+                {"id": "check", "text": "Check the service is available"}
             ],
             "correctOrder":["find","check","use"],
             "explanation":"Find, validate, then use the service."

@@ -25,9 +25,9 @@
             "type":"ordering",
             "question":"Put a service request in a safe order.",
             "items":[
-                {"id":"use","text":"Use it and log the result"},
-                {"id":"find","text":"Find the owning subsystem"},
-                {"id":"check","text":"Check the service is available"}
+                {"id":"use","text":"use"},
+                {"id":"find","text":"find"},
+                {"id":"check","text":"check"}
             ],
             "correctOrder":["find","check","use"],
             "explanation":"Find, validate, then use the service."
